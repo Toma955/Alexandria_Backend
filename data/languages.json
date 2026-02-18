@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hr",
+    "name": "Hrvatski",
+    "locale": "hr",
+    "description": "Jezični paket za hrvatski",
+    "downloadURL": null,
+    "version": "1.0"
+  },
+  {
+    "id": "en",
+    "name": "English",
+    "locale": "en",
+    "description": "English language pack",
+    "downloadURL": null,
+    "version": "1.0"
+  },
+  {
+    "id": "de",
+    "name": "Deutsch",
+    "locale": "de",
+    "description": "Sprachpaket Deutsch",
+    "downloadURL": null,
+    "version": "1.0"
+  },
+  {
+    "id": "fr",
+    "name": "Français",
+    "locale": "fr",
+    "description": "Pack de langue française",
+    "downloadURL": null,
+    "version": "1.0"
+  },
+  {
+    "id": "it",
+    "name": "Italiano",
+    "locale": "it",
+    "description": "Pacchetto lingua italiana",
+    "downloadURL": null,
+    "version": "1.0"
+  },
+  {
+    "id": "es",
+    "name": "Español",
+    "locale": "es",
+    "description": "Paquete de idioma español",
+    "downloadURL": null,
+    "version": "1.0"
+  }
+]

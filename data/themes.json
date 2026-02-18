@@ -1,0 +1,55 @@
+[
+  {
+    "id": "classic",
+    "name": "Classic",
+    "description": "Animirana blob pozadina i klasične ikone Islanda. Preuzmi pa odaberi u Dizajn → Teme.",
+    "downloadURL": "/downloads/themes/classic.zip",
+    "previewImageURL": "/downloads/themes/classic/preview.png",
+    "previewVideoURL": null,
+    "version": "1.0",
+    "iconOverrides": {
+      "settings": "gearshape",
+      "appLibrary": "square.grid.2x2",
+      "newTab": "plus.square",
+      "favorites": "star",
+      "search": "magnifyingglass",
+      "back": "chevron.left",
+      "forward": "chevron.right",
+      "globe": "globe.americas",
+      "magnifyingGlassMinus": "minus.magnifyingglass",
+      "grid": "square.grid.2x2",
+      "magnifyingGlassPlus": "plus.magnifyingglass",
+      "home": "house",
+      "reload": "arrow.clockwise",
+      "devMode": "wrench",
+      "person": "person",
+      "printer": "printer",
+      "keyboard": "keyboard",
+      "bag": "bag",
+      "plus": "plus",
+      "mic": "mic"
+    }
+  },
+  {
+    "id": "custom-dark",
+    "name": "Custom Dark",
+    "description": "Tamna tema – pozadina, boje i ikone u jednom paketu (preuzmi zip).",
+    "downloadURL": "/downloads/themes/custom-dark.zip",
+    "previewImageURL": "/downloads/themes/custom-dark/preview.png",
+    "previewVideoURL": null,
+    "version": "1.0",
+    "iconOverrides": {
+      "settings": "gearshape.fill",
+      "appLibrary": "square.grid.2x2",
+      "newTab": "plus.circle.fill",
+      "favorites": "star.fill",
+      "search": "magnifyingglass",
+      "back": "chevron.backward",
+      "forward": "chevron.forward",
+      "globe": "globe",
+      "home": "house.fill",
+      "reload": "arrow.clockwise",
+      "devMode": "hammer.fill"
+    }
+  }
+]

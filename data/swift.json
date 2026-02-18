@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "dslVersion": "1.0",
+  "libraries": [
+    { "id": "base", "name": "Osnovne biblioteke", "description": "Dolaze s aplikacijom", "downloadURL": null },
+    { "id": "special", "name": "Specijalne biblioteke", "description": "Moraju biti u zipu appa", "downloadURL": null }
+  ],
+  "additionalLibraries": []
+}

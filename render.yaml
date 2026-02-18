@@ -1,0 +1,15 @@
+# Render Blueprint – Alexandria Backend
+# Na Renderu: New → Blueprint, poveži repo i odaberi ovaj file.
+# Ako je repo korijenski = ova mapa, root directory ostavi prazan. Ako je repo parent (npr. SeDiOs), u Dashboardu postavi Root Directory: "Alexandria Backend".
+
+services:
+  - type: web
+    runtime: node
+    name: alexandria-backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+    # Render automatski postavlja PORT; server.js koristi process.env.PORT || 3848
+    # Health check (opcionalno): path /health

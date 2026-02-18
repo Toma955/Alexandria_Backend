@@ -1,0 +1,28 @@
+{
+  "id": "custom-dark",
+  "name": "Custom Dark",
+  "version": "1.0",
+  "iconOverrides": {
+    "settings": "gearshape.fill",
+    "appLibrary": "square.grid.2x2",
+    "newTab": "plus.circle.fill",
+    "favorites": "star.fill",
+    "search": "magnifyingglass",
+    "back": "chevron.backward",
+    "forward": "chevron.forward",
+    "globe": "globe",
+    "home": "house.fill",
+    "reload": "arrow.clockwise",
+    "devMode": "hammer.fill"
+  },
+  "colors": {
+    "accentHex": "ff5c00",
+    "barFillHex": "1a1a1a",
+    "primaryTextHex": "ffffff",
+    "secondaryTextHex": "b0b0b0"
+  },
+  "background": {
+    "type": "blob",
+    "blobColors": ["ff5c00", "e63333", "ff8c1a", "f24d26"]
+  }
+}

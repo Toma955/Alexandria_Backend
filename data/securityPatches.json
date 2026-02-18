@@ -1,0 +1,11 @@
+[
+  {
+    "id": "patch-2026-001",
+    "name": "Sigurnosna zakrpa 2026-001",
+    "description": "Opis zakrpe – ažuriraj prema potrebi",
+    "downloadURL": null,
+    "version": "1.0",
+    "severity": "low",
+    "publishedAt": "2026-02-18"
+  }
+]

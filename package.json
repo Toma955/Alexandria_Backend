@@ -1,0 +1,19 @@
+{
+  "name": "alexandria-backend",
+  "version": "1.0.0",
+  "description": "Backend za Alexandria app – katalog tema, jezika, fontova, Swift libs, sigurnosne zakrpe, updateovi ugrađenih aplikacija",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["alexandria", "catalog", "themes", "languages"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}

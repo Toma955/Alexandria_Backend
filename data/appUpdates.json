@@ -1,0 +1,34 @@
+[
+  {
+    "id": "vpn",
+    "name": "VPN",
+    "description": "Virtualna privatna mreža – tuneliranje i zaštita prometa.",
+    "downloadURL": null,
+    "version": "1.0",
+    "builtInAppId": "vpn"
+  },
+  {
+    "id": "security-agent",
+    "name": "Security Agent",
+    "description": "Zaštita u realnom vremenu, detekcija prijetnji.",
+    "downloadURL": null,
+    "version": "1.0",
+    "builtInAppId": "securityAgent"
+  },
+  {
+    "id": "network-traffic",
+    "name": "Network Data Traffic",
+    "description": "Pregled prometa po aplikaciji, statistika.",
+    "downloadURL": null,
+    "version": "1.0",
+    "builtInAppId": "networkTraffic"
+  },
+  {
+    "id": "dev-tools",
+    "name": "Dev Tools",
+    "description": "Alati za razvoj – konzola, inspektor, debug.",
+    "downloadURL": null,
+    "version": "1.0",
+    "builtInAppId": "devTools"
+  }
+]
